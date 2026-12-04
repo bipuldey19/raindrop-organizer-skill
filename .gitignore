@@ -1,0 +1,12 @@
+.env
+*.env
+__pycache__/
+*.pyc
+.DS_Store
+# local test data (real user data lives in ~/.config/raindrop-organizer-skill)
+config.json
+state.json
+pending.json
+plan*.json
+runs/
+backups/

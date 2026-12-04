@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "_comment": "Written by the agent after the first-run interview. Lives at ~/.config/raindrop-organizer-skill/config.json (not in the skill folder). See references/config.md for every field.",
+
+  "permissions": {
+    "collections": "ask",
+    "existing_bookmarks": "leave",
+    "tags": "add-only",
+    "new_tags": "allow"
+  },
+  "scope": "default",
+  "max_tags": 4,
+  "max_new_tags_per_run": 5,
+  "duplicates": "trash",
+  "dead_links": "tag",
+  "global_tags": ["piracy", "watchlist"],
+  "ignored_collection_ids": [],
+  "new_collection_group": null,
+  "snapshot_after_changes": true,
+  "snapshots_keep": 50,
+
+  "environment": {
+    "platform": "claude-code",
+    "token_location": "agent-settings",
+    "page_checks": true
+  },
+
+  "collections": [
+    {
+      "name": "Development",
+      "description": "Libraries, frameworks, APIs, docs, code playgrounds and repos used to build software.",
+      "tags": ["javascript", "python", "css", "api", "database", "devtools", "github", "tutorial"]
+    },
+    {
+      "name": "Design",
+      "description": "UI kits, templates, colours, fonts, icons, illustrations, stock assets, design tools, inspiration.",
+      "tags": ["ui-components", "templates", "colors", "fonts", "icons", "illustrations", "stock-assets", "inspiration"]
+    }
+  ],
+
+  "preferences": {
+    "language": "en",
+    "notes": "Free-text rules from the user, e.g. 'recipes always go to Food', 'never touch the Work collection'."
+  },
+
+  "schedule": {
+    "enabled": false,
+    "frequency": "weekly",
+    "day": "monday",
+    "time": "09:00",
+    "timezone": "UTC",
+    "platform": "",
+    "job_ref": "",
+    "report": "chat"
+  }
+}
